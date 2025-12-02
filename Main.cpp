@@ -55,7 +55,7 @@ int loadROM(chip8* c8, const char* ROMfile) {
 
 	fseek(f, 0, SEEK_END);
 	int ROMsize = ftell(f);
-	if (ROMsize > (sizeof(c8->RAM) - 0x200)) { std::cout << "ROM TOO LARGE BITCH." << std::endl; return 0; }
+	if (ROMsize > (sizeof(c8->RAM) - 0x200)) { std::cout << "ROM TOO LARGE." << std::endl; return 0; }
 
 
 	// clear RAM after 0x200
