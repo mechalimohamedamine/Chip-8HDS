@@ -19,7 +19,7 @@ mkdir build
   ```
   cmake -B build
   ```
-  (Note this work only if your pwd = the cloned dir)
+  (Note this works only if your pwd = the cloned dir)
 
 - finally build the project using:
   ```
@@ -28,9 +28,9 @@ mkdir build
   now the executable is built and can be find in build/Chip8.exe
 
  **How to use it**
-For This you need to download a Chip8 game ROM files which are freely available in the internet
-or just use the on the DEMO folder: 
--launch the game left click the ROM and chose the open with option the browse and locate the Chip8.exe and chose it
+For This you need to download a Chip8 game ROM file which is freely available in the internet
+or just use the one in the DEMO folder: 
+-to launch the game left click the ROM file and chose the 'open with' option then browse and locate  'Chip8.exe' in your system  and chose it
 
 now the game will launch 
 
