@@ -11,7 +11,7 @@ Maybe not, but a SIM nonetheless
 ```
 git clone https://github.com/mechalimohamedamine/Chip-8HDS.git
 ```
-- Make a subdirectory for the build files to go:
+- Make a subdirectory for the build files to go to:
 ```
 mkdir build
 ```
